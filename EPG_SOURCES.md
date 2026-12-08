@@ -8,7 +8,7 @@ Result of the last build. Channels are matched to the first source that lists th
 | pbs | ok - 146 channels | 0 |
 | samsung | ok - 593 channels | 137 |
 | plex | ok - 699 channels | 47 |
-| roku | ok - 736 channels | 31 |
+| roku | ok - 735 channels | 31 |
 | epgshare | failed - HTTPError: HTTP Error 404: Not Found | 0 |
 | openepg | failed - HTTPError: HTTP Error 404: Not Found | 0 |
 | openepg2 | failed - HTTPError: HTTP Error 404: Not Found | 0 |
