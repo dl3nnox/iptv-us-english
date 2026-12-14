@@ -4,7 +4,7 @@ Result of the last build. Channels are matched to the first source that lists th
 
 | Source | Status | Channels matched |
 |---|---|---|
-| pluto | ok - 3143 channels | 297 |
+| pluto | ok - 3142 channels | 297 |
 | pbs | ok - 146 channels | 0 |
 | samsung | ok - 590 channels | 138 |
 | plex | ok - 705 channels | 47 |
@@ -12,5 +12,5 @@ Result of the last build. Channels are matched to the first source that lists th
 | epgshare | failed - HTTPError: HTTP Error 404: Not Found | 0 |
 | openepg | failed - HTTPError: HTTP Error 404: Not Found | 0 |
 | openepg2 | failed - HTTPError: HTTP Error 404: Not Found | 0 |
-| epgshare2 | ok - 792 channels | 115 |
+| epgshare2 | ok - 793 channels | 115 |
 | epgshare3 | ok - 4471 channels | 0 |
