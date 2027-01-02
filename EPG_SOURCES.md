@@ -4,7 +4,7 @@ Result of the last build. Channels are matched to the first source that lists th
 
 | Source | Status | Channels matched |
 |---|---|---|
-| pluto | ok - 3111 channels | 295 |
+| pluto | ok - 3105 channels | 295 |
 | pbs | ok - 146 channels | 0 |
 | samsung | ok - 810 channels | 153 |
 | plex | ok - 703 channels | 45 |
